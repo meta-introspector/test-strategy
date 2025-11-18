@@ -10,7 +10,7 @@ keywords = ["macro", "testing", "proptest"]
 categories = ["development-tools::testing"]
 description = "Procedural macro to easily write higher-order strategies in proptest."
 edition = "2021"
-rust-version = "1.82.0"
+# rust-version = "1.82.0"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
@@ -21,22 +21,22 @@ proc-macro = true
 syn = { workspace = true }
 quote = { workspace = true }
 proc-macro2 = { workspace = true }
-structmeta = "0.3.0"
-derive-ex = "0.1.8"
+structmeta = { workspace = true }
+derive-ex = { workspace = true }
 
 [dev-dependencies]
-proptest = "1.6.0"
-trybuild = "1.0.104"
-tokio = { version = "1.44.1", features = ["rt-multi-thread"] }
+proptest = { workspace = true }
+trybuild = { workspace = true }
+tokio = { version = "1.44.1", features = ["rt-multi-thread"], workspace=true }
 anyhow = { workspace = true }
-googletest = "0.14.0"
+googletest.workspace = true # = "0.14.0"
 
 
-[workspace]
-members = ["codegen"]
+# [workspace]
+# members = ["codegen"]
 
-[workspace.dependencies]
-syn = { version = "2.0.100", features = ["visit", "full", "extra-traits"] }
-quote = "1.0.40"
-proc-macro2 = "1.0.94"
-anyhow = "1.0.97"
+# [workspace.dependencies]
+# syn = { version = "2.0.100", features = ["visit", "full", "extra-traits"] }
+# quote = "1.0.40"
+# proc-macro2 = "1.0.94"
+# anyhow = "1.0.97"
